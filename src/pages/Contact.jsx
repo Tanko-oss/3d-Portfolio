@@ -4,7 +4,7 @@ import { Suspense, useRef, useState } from "react";
 import Fox from "../models/Fox";
 import Loader from "../components/Loader";
 import Alert from "../components/Alert";
-import useAlert from "../hooks/UseAlert";
+import useAlert from "../hooks/useAlert";
 
 
 
